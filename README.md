@@ -1,5 +1,6 @@
 # Microsoft SC-401 Study Path & Exam Experience
-![Microsoft SC-401 Certificate](sc-401-certificate.png)
+![Microsoft SC-401 Certificate](https://github.com/bkghuncha/sc-401-study-path/blob/main/SC-401%20Cert.jpeg)
+
 **Certification:** Microsoft Certified: Information Security Administrator Associate (SC-401)  
 **Status:** Passed — Score 787/1000 (Passing score: 700)  
 **Date Earned:** December 14, 2026  
